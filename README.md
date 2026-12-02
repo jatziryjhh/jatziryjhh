@@ -197,19 +197,6 @@ I have worked with different technologies throughout my academic and professiona
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jatziryjhh&show_icons=true&theme=radical&title_color=FF69B4&icon_color=FF69B4&border_color=FF69B4&hide_border=false" alt="Jatziry's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatziryjhh&layout=compact&theme=radical&title_color=FF69B4&border_color=FF69B4" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jatziryjhh&theme=radical&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4&border=FF69B4" alt="GitHub Streak" />
-</p>
-
----
-
 ## 🌸 Professional References
 
 <p align="center">
